@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1063691350692",
+    "project_id": "bloom-p",
+    "storage_bucket": "bloom-p.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1063691350692:android:ff37a732059fece9e0ec31",
+        "android_client_info": {
+          "package_name": "com.example.bloom_p"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkdL3XWsa1MTGD_wUZK9myqfFhiAVlkjM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
